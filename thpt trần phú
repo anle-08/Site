@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giới thiệu Trường THPT Trần Phú</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f8fb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #005bea, #00c6fb);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+    }
+
+    nav {
+      background: #003b8e;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      color: #005bea;
+      margin-bottom: 15px;
+      border-left: 6px solid #00c6fb;
+      padding-left: 10px;
+    }
+
+    .activities {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: #eef7ff;
+      padding: 20px;
+      border-radius: 12px;
+      transition: 0.3s;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: #dff0ff;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      text-align: center;
+      background: #003b8e;
+      color: white;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      background: #005bea;
+      color: white;
+      padding: 12px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #003b8e;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Trường THPT Trần Phú</h1>
+    <p>Nơi chắp cánh ước mơ - Rèn đức, luyện tài, vững bước tương lai</p>
+  </header>
+
+  <nav>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#hoatdong">Hoạt động</a>
+    <a href="#hinhanh">Hình ảnh</a>
+    <a href="#lienhe">Liên hệ</a>
+  </nav>
+
+  <section id="gioithieu">
+    <h2>Giới thiệu về nhà trường</h2>
+    <p>
+      Trường THPT Trần Phú là ngôi trường có truyền thống hiếu học, là nơi đào tạo
+      và bồi dưỡng nhiều thế hệ học sinh chăm ngoan, học giỏi. Nhà trường luôn chú trọng
+      phát triển toàn diện về kiến thức, kỹ năng và đạo đức cho học sinh.
+    </p>
+    <p style="margin-top: 15px;">
+      Với đội ngũ giáo viên tận tâm, cơ sở vật chất ngày càng hiện đại và môi trường học tập
+      thân thiện, THPT Trần Phú luôn là niềm tự hào của nhiều thế hệ học sinh.
+    </p>
+    <a class="btn" href="#hoatdong">Xem các hoạt động</a>
+  </section>
+
+  <section id="hoatdong">
+    <h2>Các hoạt động nổi bật</h2>
+    <div class="activities">
+      <div class="card">
+        <h3>📚 Hoạt động học tập</h3>
+        <p>
+          Tổ chức các tiết học sáng tạo, phụ đạo học sinh, bồi dưỡng học sinh giỏi,
+          ôn tập cho các kỳ thi quan trọng.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🎭 Văn nghệ - Thể thao</h3>
+        <p>
+          Các hội thi văn nghệ, bóng đá, bóng chuyền, cầu lông giúp học sinh rèn luyện
+          thể chất và phát triển năng khiếu.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🌱 Hoạt động ngoại khóa</h3>
+        <p>
+          Tổ chức tham quan, sinh hoạt chủ đề, hoạt động trải nghiệm sáng tạo và giáo dục kỹ năng sống.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>❤️ Hoạt động thiện nguyện</h3>
+        <p>
+          Phong trào quyên góp, giúp đỡ học sinh khó khăn, tham gia các chương trình vì cộng đồng.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="hinhanh">
+    <h2>Hình ảnh minh họa</h2>
+    <p>Bạn có thể thay các ảnh dưới đây bằng ảnh thật của trường THPT Trần Phú nếu có.</p>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7" alt="Hình ảnh trường học">
+      <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1" alt="Hoạt động học sinh">
+      <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0" alt="Lớp học">
+    </div>
+  </section>
+
+  <section id="lienhe">
+    <h2>Liên hệ</h2>
+    <p><strong>Trường THPT Trần Phú</strong></p>
+    <p>Địa chỉ: (Bạn điền địa chỉ trường tại đây)</p>
+    <p>Email: tranphu@school.edu.vn</p>
+    <p>Điện thoại: 0123 456 789</p>
+    <p style="margin-top: 15px;">
+      Trang web được tạo nhằm giới thiệu về nhà trường và các hoạt động nổi bật của học sinh.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Trường THPT Trần Phú | Thiết kế bởi học sinh</p>
+  </footer>
+
+</body>
+</html>
